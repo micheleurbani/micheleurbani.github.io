@@ -17,13 +17,13 @@ authors:
     affiliations:
       name: Department of Industrial Engineering, University of Trento
 toc:
-    - name: Motivations
-    - name: Research goals
-    - name: Methodology
-    - name: Algorithm architecture
-    - name: Experimental setting
-    - name: Selected results
-    - name: Conclusions and future research
+  - name: Motivations
+  - name: Research goals
+  - name: Methodology
+  - name: Algorithm architecture
+  - name: Experimental setting
+  - name: Selected results
+  - name: Conclusions and future research
 ---
 
 Selection hyper-heuristics (SSHH) are search strategies that can be successfully applied to multi-objective optimization (MOO) problems.
@@ -37,15 +37,15 @@ The proposed methodology was found to produce production-ready solutions and the
 
 ## Motivations
 
-* Selection hyper-heuristics (SSHH) are search strategies that can be successfully applied to multiobjective optimization problems<d-cite key="DRAKE2020405"></d-cite>.
-* Learning a single selection rule in a SSHH might be limiting because the information from the multiple objectives might be unexploited<d-cite key="TRICOIRE20123089"></d-cite>.
-* Algorithms based on sequences of problem-specific low-level heuristics can efficiently solve complex combinatorial problem<d-cite key="kheiri2020inventory"></d-cite>.
+- Selection hyper-heuristics (SSHH) are search strategies that can be successfully applied to multiobjective optimization problems<d-cite key="DRAKE2020405"></d-cite>.
+- Learning a single selection rule in a SSHH might be limiting because the information from the multiple objectives might be unexploited<d-cite key="TRICOIRE20123089"></d-cite>.
+- Algorithms based on sequences of problem-specific low-level heuristics can efficiently solve complex combinatorial problem<d-cite key="kheiri2020inventory"></d-cite>.
 
 ## Research goals
 
-* A novel approach named the **multi-policy** approach is proposed to further enhance the searching ability of sequence-based selection hyper-heuristics.
-* The multi-policy approach performs **online** learning of the select policies. One selection policy per objective is learned using objective-wise information.
-* The proposed algorithm is tested on a **real-world** instance of the vehicle routing problem with pickup and delivery (VRPPD).
+- A novel approach named the **multi-policy** approach is proposed to further enhance the searching ability of sequence-based selection hyper-heuristics.
+- The multi-policy approach performs **online** learning of the select policies. One selection policy per objective is learned using objective-wise information.
+- The proposed algorithm is tested on a **real-world** instance of the vehicle routing problem with pickup and delivery (VRPPD).
 
 ## Methodology
 
@@ -130,7 +130,7 @@ Data are inspired to a **real-world case study**: a geography with non-Euclidean
 
 ## Conclusions and future research
 
-* **Learning selection policies** is not straightforward. Extensive testing of the learning rule is required over a large and diverse set of instances of the problem studied.
-* **Online learning** in multiobjective combinatorial problems is **time expensive**. Either a high-performance implementation of the algorithm exists, or offline learning should be considered.
-* **Comparative analysis** of the proposed multi-policy hyper heuristic is required. Algorithms such as multiobjective local search (MOLS) and choice function hyper heuristic (CFHH) will be considered for testing over **large** (e.g., up to 500 nodes) and **diverse** (e.g. geography, load, time windows) **problem instances**.
-* **Sampling of LLH sequences** yield widely variable execution times when the termination criterion is the number of iterations, which might be undesirable in the production phase.
+- **Learning selection policies** is not straightforward. Extensive testing of the learning rule is required over a large and diverse set of instances of the problem studied.
+- **Online learning** in multiobjective combinatorial problems is **time expensive**. Either a high-performance implementation of the algorithm exists, or offline learning should be considered.
+- **Comparative analysis** of the proposed multi-policy hyper heuristic is required. Algorithms such as multiobjective local search (MOLS) and choice function hyper heuristic (CFHH) will be considered for testing over **large** (e.g., up to 500 nodes) and **diverse** (e.g. geography, load, time windows) **problem instances**.
+- **Sampling of LLH sequences** yield widely variable execution times when the termination criterion is the number of iterations, which might be undesirable in the production phase.

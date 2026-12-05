@@ -13,12 +13,11 @@ authors:
     affiliations:
       name: University of Trento
 toc:
-    - name: Introduction
-    - name: Case study
-    - name: Technology
-    - name: Results
+  - name: Introduction
+  - name: Case study
+  - name: Technology
+  - name: Results
 ---
-
 
 ## Introduction
 
@@ -40,6 +39,7 @@ A unique requirement in this case study is the synchronization of interventions,
 The central challenge in managing the maintenance of a building portfolio is ensuring compliance with due dates. With up to 600 activities in the case study, each with distinct due dates, the task of combining urgent tasks with maintenance of nearby buildings becomes complex for human decision-makers.
 Prioritizing tasks through a scoring system, based on their proximity to due dates, facilitates effective selection.
 This approach allows for:
+
 1. Inserting the most urgent activities in the maintenance schedule with a very high probability.
 1. Filling operators' free time with lower-scoring activities.
 1. Reassessing previously unselected activities with higher priority on subsequent days to prevent leaving buildings unattended.
@@ -68,8 +68,8 @@ This simple form of experience-based intelligence attributes the adaptability fe
 
 A solution to the maintenance planning problem can be indirectly described by a collection of lists, each encoding the ids of the buildings to be visited by a technician.
 The ALNS algorithm interacts with a solution by means of a set of heuristic rules, namely a list of well-known rules that can be used to improve a solution.
-For example, the *or-opt* rule swaps the position of a visit along a route with all the other positions to check if an improvement is possible.
-The *2-opt* rule is slightly more explorative than or-opt: it randomly choose a visit along two different routes and split the route into head and tail. Finally, to produce two new routes, the tails are swapped.
+For example, the _or-opt_ rule swaps the position of a visit along a route with all the other positions to check if an improvement is possible.
+The _2-opt_ rule is slightly more explorative than or-opt: it randomly choose a visit along two different routes and split the route into head and tail. Finally, to produce two new routes, the tails are swapped.
 The figure below shows the or-opt and 2-opt operators using an animation.
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">

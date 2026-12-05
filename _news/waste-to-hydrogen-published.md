@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper entitled *Waste to Hydrogen System Dynamic Modelling* has been published in the Proceedings of the Asian Modelica & FMI Conference. Give it a look [DOI: 10.3384/ecp223283](https://doi.org/10.3384/ecp223283)!
+Our paper entitled _Waste to Hydrogen System Dynamic Modelling_ has been published in the Proceedings of the Asian Modelica & FMI Conference. Give it a look [DOI: 10.3384/ecp223283](https://doi.org/10.3384/ecp223283)!
